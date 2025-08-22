@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastre-se na Petz | Pet Shop Online</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="./style/style.css" rel="stylesheet" />
+
+</head>
+<body class="bg-gray-50 min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-4">
+        <div class="container mx-auto px-4 flex justify-center">
+            <a href="https://www.petz.com.br/" class="flex items-center">
+                <img src="https://static-file.petz.com.br/platforms/img/ds/petz/logo-petz_rebranding-primary.svg" 
+                     alt="Petz - Pet Shop Online" class="h-12">
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex items-center justify-center py-8">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="md:flex">
+                    <!-- Left Column - Benefits -->
+                    <div class="md:w-1/2 bg-gradient-to-br from-blue-500 to-blue-600 p-8 text-white hidden md:block">
+                        <div class="flex items-center mb-6">
+                            <img src="https://www.petz.com.br/checkout/img/safety.b5b53e3f.svg" alt="Ambiente Seguro" class="h-8 mr-2">
+                            <span class="font-semibold">Ambiente Seguro</span>
+                        </div>
+                        
+                        <h2 class="text-2xl font-bold mb-6">Crie sua conta</h2>
+                        
+                        <div class="mb-8">
+                            <h3 class="text-xl font-semibold mb-4">É rápido, fácil e gratuito!</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mt-1 mr-2 text-blue-200"></i>
+                                    <span>Acesso a ofertas exclusivas e descontos</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mt-1 mr-2 text-blue-200"></i>
+                                    <span>Gerencie sua Assinatura Petz</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mt-1 mr-2 text-blue-200"></i>
+                                    <span>Acompanhe seus pedidos</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mt-1 mr-2 text-blue-200"></i>
+                                    <span>Programa de recompensas</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mt-1 mr-2 text-blue-200"></i>
+                                    <span>Histórico de compras</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column - Form -->
+                    <div class="md:w-1/2 p-8">
+                        <div class="md:hidden flex items-center justify-between mb-6">
+                            <div class="flex items-center">
+                                <img src="https://www.petz.com.br/checkout/img/safety.b5b53e3f.svg" alt="Ambiente Seguro" class="h-6 mr-2">
+                                <span class="font-semibold text-sm">Ambiente Seguro</span>
+                            </div>
+                            <div class="text-sm text-gray-500">
+                                <i class="fas fa-lock"></i> Seguro
+                            </div>
+                        </div>
+                        
+                        <h1 class="text-2xl font-bold text-gray-800 mb-6">Dados de Pagamento</h1>
+                        
+                        <div class="flex border-b mb-6">
+                            <button class="flex-1 py-2 font-medium text-blue-600 border-b-2 border-blue-600">
+                                Pessoa Física
+                            </button>
+                            <button class="flex-1 py-2 font-medium text-gray-500 hover:text-gray-700">
+                                Pessoa Jurídica
+                            </button>
+                        </div>
+                        
+                        <form id="registerForm" class="space-y-4">
+                            <div>
+                                <label for="fullName" class="block text-sm font-medium text-gray-700 mb-1">Nome e sobrenome</label>
+                                <input type="text" id="fullName" name="fullName" 
+                                       class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" 
+                                       required>
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">E-mail</label>
+                                <input type="email" id="email" name="email" 
+                                       class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" 
+                                       required>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Celular</label>
+                                    <input type="tel" id="phone" name="phone" 
+                                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" 
+                                           required>
+                                </div>
+                                <div>
+                                    <label for="secondaryPhone" class="block text-sm font-medium text-gray-700 mb-1">Telefone (opcional)</label>
+                                    <input type="tel" id="secondaryPhone" name="secondaryPhone" 
+                                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Número do cartão</label>
+                                    <input type="tel" id="phone" name="phone" 
+                                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" 
+                                           required>
+                                </div>
+                                <div>
+                                    <label for="secondaryPhone" class="block text-sm font-medium text-gray-700 mb-1">CVV</label>
+                                    <input type="tel" id="secondaryPhone" name="secondaryPhone" 
+                                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition">
+                                </div>
+                                <div style="display: flex; flex-direction: row;">
+                                    <label for="secondaryPhone" class="block text-sm font-medium text-gray-700 mb-1">Mês e Ano</label>
+                                    <input type="tel" id="secondaryPhone" name="secondaryPhone" 
+                                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition">
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label for="gender" class="block text-sm font-medium text-gray-700 mb-1">Gênero (opcional)</label>
+                                    <select id="gender" name="gender" 
+                                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition">
+                                        <option value="">Selecione</option>
+                                        <option value="male">Masculino</option>
+                                        <option value="female">Feminino</option>
+                                        <option value="other">Outro</option>
+                                        <option value="prefer-not-to-say">Prefiro não dizer</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="birthDate" class="block text-sm font-medium text-gray-700 mb-1">Data de nascimento (opcional)</label>
+                                    <input type="date" id="birthDate" name="birthDate" 
+                                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="cpf" class="block text-sm font-medium text-gray-700 mb-1">CPF</label>
+                                <input type="text" id="cpf" name="cpf" 
+                                       class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" 
+                                       required>
+                            </div>
+                            
+                            <div class="password-container relative">
+                                <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Senha</label>
+                                <input type="password" id="password" name="password" 
+                                       class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" 
+                                       required>
+                                <button type="button" class="password-toggle absolute right-3 top-8 text-gray-400 opacity-0 md:opacity-100 hover:text-gray-600 transition" onclick="togglePassword('password')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <div class="flex mt-1 space-x-1">
+                                    <div id="strength-1" class="password-strength flex-1 bg-gray-200 rounded-full"></div>
+                                    <div id="strength-2" class="password-strength flex-1 bg-gray-200 rounded-full"></div>
+                                    <div id="strength-3" class="password-strength flex-1 bg-gray-200 rounded-full"></div>
+                                    <div id="strength-4" class="password-strength flex-1 bg-gray-200 rounded-full"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="password-container relative">
+                                <label for="confirmPassword" class="block text-sm font-medium text-gray-700 mb-1">Confirmar a senha</label>
+                                <input type="password" id="confirmPassword" name="confirmPassword" 
+                                       class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition" 
+                                       required>
+                                <button type="button" class="password-toggle absolute right-3 top-8 text-gray-400 opacity-0 md:opacity-100 hover:text-gray-600 transition" onclick="togglePassword('confirmPassword')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="text-sm text-gray-600">
+                                <p class="font-medium mb-2">Padrão de Senha:</p>
+                                <ul class="grid grid-cols-2 gap-1">
+                                    <li class="flex items-center" id="length-requirement">
+                                        <i class="fas fa-circle text-xs mr-2 text-gray-300"></i>
+                                        <span>Mínimo 8 caracteres</span>
+                                    </li>
+                                    <li class="flex items-center" id="lowercase-requirement">
+                                        <i class="fas fa-circle text-xs mr-2 text-gray-300"></i>
+                                        <span>Letra Minúscula</span>
+                                    </li>
+                                    <li class="flex items-center" id="uppercase-requirement">
+                                        <i class="fas fa-circle text-xs mr-2 text-gray-300"></i>
+                                        <span>Letra Maiúscula</span>
+                                    </li>
+                                    <li class="flex items-center" id="number-requirement">
+                                        <i class="fas fa-circle text-xs mr-2 text-gray-300"></i>
+                                        <span>Números</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="flex items-start mt-4">
+                                <input type="checkbox" id="terms" name="terms" 
+                                       class="mt-1 mr-2 rounded border-gray-300 text-blue-600 focus:ring-blue-500" required>
+                                <label for="terms" class="text-sm text-gray-700">
+                                    Concordo com os <a href="#" class="text-blue-600 hover:underline">Termos de Uso</a> e 
+                                    <a href="#" class="text-blue-600 hover:underline">Política de Privacidade</a>
+                                </label>
+                            </div>
+                            
+                            <button type="submit" 
+                                    class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-4 rounded-lg transition duration-300 flex items-center justify-center">
+                               <a href="./index.html">Finalizar Compra</a>
+                                <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                            
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t py-6">
+        <div class="container mx-auto px-4 text-center text-gray-500 text-sm">
+            <p>© 2025 Petz - Todos os direitos reservados</p>
+            <div class="flex justify-center space-x-4 mt-2">
+                <a href="#" class="hover:text-blue-600 transition">Termos de Uso</a>
+                <a href="#" class="hover:text-blue-600 transition">Política de Privacidade</a>
+                <a href="#" class="hover:text-blue-600 transition">Ajuda</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script/script.js"></script>
+</body>
+</html>

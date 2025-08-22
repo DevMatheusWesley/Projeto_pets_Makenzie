@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petz - Tudo que seu pet precisa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="./style/style.css" rel="stylesheet" />
+    
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Top Bar -->
+    <div class="bg-purple-800 text-white text-sm py-1 px-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <div>
+                <span>Atendimento: (11) 4x0x-45-xx</span>
+            </div>
+            <div class="flex space-x-4">
+                <a href="#" class="hover:text-purple-200">Ajuda</a>
+                <a href="#" class="hover:text-purple-200">Lojas</a>
+                <a href="#" class="hover:text-purple-200">Blog</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="w-32">
+                    <img src="https://static-file.petz.com.br/platforms/img/ds/petz/logo-petz-primary.svg" alt="Petz Logo" class="w-full">
+                </div>
+
+                <!-- Search Bar -->
+                <div class="flex-1 mx-6">
+                    <div class="relative">
+                        <input type="text" placeholder="O que seu pet precisa?" class="w-full py-2 px-4 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        <button class="absolute right-0 top-0 h-full px-4 text-gray-500">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- User Actions -->
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="text-gray-700 hover:text-purple-600">
+                        <i class="far fa-user text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-700 hover:text-purple-600">
+                        <i class="far fa-heart text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-700 hover:text-purple-600 relative">
+                        <i class="fas fa-shopping-bag text-xl"></i>
+                        <span class="absolute -top-2 -right-2 bg-purple-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <!-- Main Categories -->
+                <div class="flex space-x-6">
+                    <!-- Cachorro Mega Menu -->
+                    <div class="relative has-mega-menu group">
+                        <button class="flex items-center space-x-1 text-gray-700 hover:text-purple-600 font-medium">
+                            <span>Inicio</span>
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </button>     
+                    </div>
+
+                    <!-- Gato -->
+                    <div class="relative has-mega-menu group">
+                        <button class="flex items-center space-x-1 text-gray-700 hover:text-purple-600 font-medium">
+                            <span>Gato</span>
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </button>
+                        
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Promo/Services -->
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="flex items-center text-red-600 hover:text-red-700 font-medium">
+                        <i class="fas fa-tag mr-1"></i>
+                        <span>Promoções</span>
+                    </a>
+                    <a href="#" class="flex items-center text-gray-700 hover:text-purple-600 font-medium">
+                        <i class="fas fa-cut mr-1"></i>
+                        <span>Serviços</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Carousel -->
+    <div class="relative bg-gray-100 overflow-hidden">
+        <div class="relative h-96 overflow-hidden">
+            <!-- Carousel Items -->
+            <div class="carousel-item absolute inset-0 flex items-center justify-center transition-transform duration-500">
+                <img src="https://images.petz.com.br/fotos/Home_Desktop_1900x390_Anivers%C3%A1rio_Viveiros-e-Gaiolas_20-OFF.jpg" alt="Promoção Viveiros e Gaiolas" class="w-full h-full object-cover">
+            </div>
+            <div class="carousel-item absolute inset-0 flex items-center justify-center transition-transform duration-500 transform translate-x-full">
+                <img src="https://images.petz.com.br/fotos/Home_Desk_1900x390_Banho-e-Tosa-Cupom15OFF.jpg" alt="Banho e Tosa 15% OFF" class="w-full h-full object-cover">
+            </div>
+            <div class="carousel-item absolute inset-0 flex items-center justify-center transition-transform duration-500 transform translate-x-full">
+                <img src="https://images.petz.com.br/fotos/Anivers%C3%A1rio-70-off-desk.jpg" alt="Aniversário Petz 70% OFF" class="w-full h-full object-cover">
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-70 rounded-full p-2 shadow-md hover:bg-opacity-100">
+                <i class="fas fa-chevron-left text-gray-800"></i>
+            </button>
+            <button class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-70 rounded-full p-2 shadow-md hover:bg-opacity-100">
+                <i class="fas fa-chevron-right text-gray-800"></i>
+            </button>
+
+            <!-- Carousel Indicators -->
+            <div class="absolute bottom-4 left-0 right-0 flex justify-center space-x-2">
+                <button class="w-3 h-3 rounded-full bg-white bg-opacity-70 hover:bg-opacity-100"></button>
+                <button class="w-3 h-3 rounded-full bg-white bg-opacity-30 hover:bg-opacity-100"></button>
+                <button class="w-3 h-3 rounded-full bg-white bg-opacity-30 hover:bg-opacity-100"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Categories -->
+    <section class="py-8 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Tudo para cachorros</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
+                <a href="#" class="flex flex-col items-center p-4 rounded-lg hover:bg-purple-50 transition-colors">
+                    <div class="w-16 h-16 mb-2">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/home/cachorros/racao-selections.png" alt="Ração" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Ração</span>
+                </a>
+                <a href="#" class="flex flex-col items-center p-4 rounded-lg hover:bg-purple-50 transition-colors">
+                    <div class="w-16 h-16 mb-2">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/home/cachorros/petiscos-e-ossos.webp" alt="Petisco e Osso" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Petisco e Osso</span>
+                </a>
+                <a href="#" class="flex flex-col items-center p-4 rounded-lg hover:bg-purple-50 transition-colors">
+                    <div class="w-16 h-16 mb-2">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/home/cachorros/higiene.webp" alt="Higiene" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Higiene</span>
+                </a>
+                <a href="#" class="flex flex-col items-center p-4 rounded-lg hover:bg-purple-50 transition-colors">
+                    <div class="w-16 h-16 mb-2">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/home/cachorros/farmacia-bravecto.webp" alt="Farmácia" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Farmácia</span>
+                </a>
+                <a href="#" class="flex flex-col items-center p-4 rounded-lg hover:bg-purple-50 transition-colors">
+                    <div class="w-16 h-16 mb-2">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/home/cachorros/brinquedos-cachorro.webp" alt="Brinquedos" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Brinquedos</span>
+                </a>
+                <a href="#" class="flex flex-col items-center p-4 rounded-lg hover:bg-purple-50 transition-colors">
+                    <div class="w-16 h-16 mb-2">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/home/cachorros/coleiras-guia-e-peitoral.webp" alt="Coleiras" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Coleiras</span>
+                </a>
+                <a href="#" class="flex flex-col items-center p-4 rounded-lg hover:bg-purple-50 transition-colors">
+                    <div class="w-16 h-16 mb-2">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/home/cachorros/beleza-e-limpeza.webp" alt="Beleza" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Beleza</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended Products -->
+    <section class="py-8 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-800">Produtos recomendados</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm transition-transform duration-300">
+                    <div class="relative">
+                        <img src="https://images.petz.com.br/fotos/1720725415371_mini.jpg" alt="Tapete Higiênico Petz" class="w-full h-48 object-contain">
+                        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded">15% OFF</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-medium text-gray-800 mb-1">Tapete Higiênico Petz para Cães Superabsorvente 30 Unidades</h3>
+                        <div class="text-xs text-gray-500 mb-2">A partir de <span class="line-through">R$99,99</span></div>
+                        <div class="flex items-center">
+                            <span class="text-lg font-bold text-purple-600">R$84,99</span>
+                            <span class="ml-2 text-xs text-green-600" style="cursor:pointer;">
+                                <a href="./item_1.html" class="ml-2 text-xs text-green-600">Comprar</a>
+                                </span>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="py-8 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Serviços Petz</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="#" class="flex flex-col items-center p-6 bg-purple-50 rounded-lg hover:bg-purple-100 transition-colors">
+                    <div class="w-16 h-16 mb-4">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/logo/seres-veterinario.svg" alt="Seres Veterinário" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Seres veterinário</span>
+                </a>
+                <a href="#" class="flex flex-col items-center p-6 bg-purple-50 rounded-lg hover:bg-purple-100 transition-colors">
+                    <div class="w-16 h-16 mb-4">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/logo/banho-e-tosa.svg" alt="Banho e Tosa" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Banho e tosa</span>
+                </a>
+                <a href="#" class="flex flex-col items-center p-6 bg-purple-50 rounded-lg hover:bg-purple-100 transition-colors">
+                    <div class="w-16 h-16 mb-4">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/logo/adestramento.svg" alt="Adestramento" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Adestramento</span>
+                </a>
+                <a href="#" class="flex flex-col items-center p-6 bg-purple-50 rounded-lg hover:bg-purple-100 transition-colors">
+                    <div class="w-16 h-16 mb-4">
+                        <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/logo/adote-petz.svg" alt="Adote Petz" class="w-full h-full object-contain">
+                    </div>
+                    <span class="text-sm text-center font-medium text-gray-700">Adote Petz</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="py-8 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Vantagens de comprar na Petz</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm">
+                    <div class="w-12 h-12 mb-3 text-purple-600">
+                        <i class="fas fa-truck text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Receba em Horas</h3>
+                    <p class="text-xs text-gray-600 text-center">Confira as regras</p>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm">
+                    <div class="w-12 h-12 mb-3 text-purple-600">
+                        <i class="fas fa-shipping-fast text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Frete Grátis Brasil</h3>
+                    <p class="text-xs text-gray-600 text-center">Confira as regras</p>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm">
+                    <div class="w-12 h-12 mb-3 text-purple-600">
+                        <i class="fas fa-credit-card text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Até 3x Sem Juros</h3>
+                    <p class="text-xs text-gray-600 text-center">Confira as regras</p>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-sm">
+                    <div class="w-12 h-12 mb-3 text-purple-600">
+                        <i class="fas fa-store text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-1">Retire e Troque na Loja</h3>
+                    <p class="text-xs text-gray-600 text-center">Confira as regras</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section class="py-8 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Marcas favoritas</h2>
+            <div class="grid grid-cols-3 md:grid-cols-6 gap-4">
+                <a href="#" class="flex justify-center p-4 bg-gray-50 rounded-lg hover:bg-purple-50 transition-colors">
+                    <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/brands/Selections.png" alt="Selections" class="h-12 object-contain">
+                </a>
+                <a href="#" class="flex justify-center p-4 bg-gray-50 rounded-lg hover:bg-purple-50 transition-colors">
+                    <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/brands/Spike.png" alt="Spike" class="h-12 object-contain">
+                </a>
+                <a href="#" class="flex justify-center p-4 bg-gray-50 rounded-lg hover:bg-purple-50 transition-colors">
+                    <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/brands/SuperSecao.jpg" alt="Super Secão" class="h-12 object-contain">
+                </a>
+                <a href="#" class="flex justify-center p-4 bg-gray-50 rounded-lg hover:bg-purple-50 transition-colors">
+                    <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/brands/ZeeDog.png" alt="Zee Dog" class="h-12 object-contain">
+                </a>
+                <a href="#" class="flex justify-center p-4 bg-gray-50 rounded-lg hover:bg-purple-50 transition-colors">
+                    <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/brands/NutriFresh.png" alt="Nutri Fresh" class="h-12 object-contain">
+                </a>
+                <a href="#" class="flex justify-center p-4 bg-gray-50 rounded-lg hover:bg-purple-50 transition-colors">
+                    <img src="https://static-file.petz.com.br/platforms/img/product/ecommerce/brands/Elanco.png" alt="Elanco" class="h-12 object-contain">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-8 mb-8">
+                <!-- Sobre -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Sobre</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Quem somos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Nossas lojas</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Trabalhe conosco</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Portal Petz</a></li>
+                    </ul>
+                </div>
+
+                <!-- Acesse -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Acesse</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Meu Cadastro</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Meus Pedidos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Minhas Assinaturas</a></li>
+                    </ul>
+                </div>
+
+                <!-- Pra você -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Pra você</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Assinatura Petz</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Clubz</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Promoções</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Blog Petz</a></li>
+                    </ul>
+                </div>
+
+                <!-- Serviços -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Serviços</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Banho e Tosa</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Centro Veterinário</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Adote Petz</a></li>
+                    </ul>
+                </div>
+
+                <!-- Precisa de ajuda? -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Precisa de ajuda?</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Fale com a gente</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Trocas e devoluções</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Como Comprar</a></li>
+                    </ul>
+                </div>
+
+                <!-- Políticas -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Políticas</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Entrega</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Frete grátis</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacidade</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="border-t border-gray-800 pt-6 mb-6">
+                <h3 class="text-lg font-bold mb-4">Redes Sociais</h3>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-purple-600">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-purple-600">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-purple-600">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-purple-600">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-purple-600">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-purple-600">
+                        <i class="fab fa-pinterest-p"></i>
+                    </a>
+                </div>
+            </div>
+            
+            
+    </footer>
+
+    <script src="./script/script.js"></script>
+</body>
+</html>
